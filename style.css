@@ -1,0 +1,141 @@
+body {
+    padding:0;
+    margin:0;
+    background-color: aliceblue;
+}
+.sidebar {
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color:rgb(247, 198, 206);
+  position: fixed;
+  height: 100%;
+  overflow: auto;
+}
+.sidebar a {
+  display: block;
+  color: black;
+  padding: 16px;
+  text-decoration: none;
+  font-weight:bold;
+}
+.sidebar a.active {
+  background-color:rgb(145, 145, 238);
+  color:white;
+}
+.sidebar a:hover:not(.active) {
+  background-color:rgb(145, 145, 238);
+  color: white;
+}
+div.content {
+  margin-left: 200px;
+  padding: 1px 16px;
+  height: 1000px;
+}
+.sidebar a:nth-child(8){
+  margin-top:20px;
+}
+.header {
+  padding-left:210px;
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+}
+.searchBar {
+  cursor:initial;
+  border-radius:30px;
+  border-style:solid;
+  border-color:rgb(145, 145, 238);
+  height:30px;
+  width:900px;
+  background-color:lavenderblush;
+
+}
+.profile-pic {
+  height:37px;
+  border-radius:20px;
+}
+.icon-button {
+  height:30px;
+  width:30px;
+  border-radius: 30px;
+  border-style:solid;
+  border-color:rgb(145, 145, 238);
+  margin-left:100px;
+}
+.username {
+  font-weight:bold;
+  font-size:large
+}
+.userinfo {
+  display: flex;
+  align-items:end;
+  justify-content: space-around;
+  margin-left:auto;
+}
+.fas.fa-search {
+  padding-right:10px;
+}
+.profile-pic2 {
+ height:150px;
+ width:150px;
+ border-radius:200px;
+ margin-top:20px;
+}
+.next-line {
+  margin-left:200px;
+  display:flex;
+  border-bottom:solid white;
+ box-shadow: 0 4px 5px grey;
+
+
+}
+.fml2 {
+  margin-bottom:0;
+}
+.btn-new , .btn-upload , .btn-share {
+  border-radius:500px;
+  height:50px;
+  width:100px;
+  background-color:rgb(145, 145, 238) ;
+  font-weight:bolder;
+  justify-content: space-between;
+}
+.btn-new:hover , .btn-upload:hover , .btn-share:hover{
+  background-color:rgb(247, 198, 206) ;
+  color:white;
+}
+.btns {
+  display: flex;
+  justify-content: flex-end; 
+  gap: 20px; 
+  width: 100%; 
+  margin-top: 50px; 
+}
+.fml4{
+  margin-left:210px;
+  margin-top:20px;
+  display:grid;
+  gap:30px;
+  grid-template-columns: repeat(3, 400px);
+  grid-auto-rows: 300px;
+  }
+.one , .two , .three ,.four , .five , .six {
+  border:solid white;
+  box-shadow:2px 5px 6px grey;
+  border-radius:20px;
+  border-left: 10px solid rgb(247, 198, 206);
+  background-color: white;
+}
+.idc {
+  margin-left:210px;
+}
+.ann {
+  margin-left:500px;
+}
+.seven {
+  display:grid;
+  grid-template-columns:400px ;
+  grid-template-rows: 400px;
+  margin-left:210px;
+}
